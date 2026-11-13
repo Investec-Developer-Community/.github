@@ -14,5 +14,7 @@ To find out more, check out these links, or get in touch by emailing the Investe
 - [Raise a production issue](https://github.com/Investec-Developer-Community/.github/issues)
 - [Feature Requests and Discussions](https://github.com/orgs/Investec-Developer-Community/discussions)
 - [Community Champions Programme](https://investec.gitbook.io/programmable-banking-community-wiki/community/community-champions)
+- [Looking for a quick starter project idea](https://investec-developer-community.github.io/investec-developer-starter-kits/)
 - 🦄 [Community Open-source projects](https://github.com/Investec-Developer-Community/Community-Projects)
 - 🕹️ [Debug APIs & Card code to win some swag](https://github.com/Investec-Developer-Community/investec-dev-quest)
+- 📸 [Grab your event badge here for events or bounties](https://investec-developer-community.github.io/investec-developer-badge-builder/)
